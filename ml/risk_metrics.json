@@ -1,0 +1,90 @@
+{
+  "task": "risk",
+  "seed": 42,
+  "best_params": {
+    "n_estimators": 260,
+    "max_depth": 14,
+    "min_samples_leaf": 6,
+    "min_samples_split": 12
+  },
+  "cv_macro_f1": 0.8965729901431653,
+  "train_metrics": {
+    "accuracy": 0.9389322916666667,
+    "macro_f1": 0.9339999154214337,
+    "weighted_f1": 0.9398649972674347,
+    "report": {
+      "High": {
+        "precision": 0.9827038475114719,
+        "recall": 0.9547325102880658,
+        "f1-score": 0.9685162636980345,
+        "support": 5832.0
+      },
+      "Low": {
+        "precision": 0.9688369504730105,
+        "recall": 0.9265566790846195,
+        "f1-score": 0.9472252448313384,
+        "support": 5637.0
+      },
+      "Moderate": {
+        "precision": 0.8438298861259587,
+        "recall": 0.9331791313287072,
+        "f1-score": 0.886258237734928,
+        "support": 3891.0
+      },
+      "accuracy": 0.9389322916666667,
+      "macro avg": {
+        "precision": 0.9317902280368138,
+        "recall": 0.9381561069004641,
+        "f1-score": 0.9339999154214337,
+        "support": 15360.0
+      },
+      "weighted avg": {
+        "precision": 0.9424352093371985,
+        "recall": 0.9389322916666667,
+        "f1-score": 0.9398649972674347,
+        "support": 15360.0
+      }
+    }
+  },
+  "holdout_metrics": {
+    "accuracy": 0.9091145833333333,
+    "macro_f1": 0.8993149196313609,
+    "weighted_f1": 0.9112469160125154,
+    "report": {
+      "High": {
+        "precision": 0.9722627737226277,
+        "recall": 0.925642807505212,
+        "f1-score": 0.9483802064791741,
+        "support": 1439.0
+      },
+      "Low": {
+        "precision": 0.9520833333333333,
+        "recall": 0.9097544790975448,
+        "f1-score": 0.9304377332880895,
+        "support": 1507.0
+      },
+      "Moderate": {
+        "precision": 0.7650485436893204,
+        "recall": 0.8814317673378076,
+        "f1-score": 0.8191268191268192,
+        "support": 894.0
+      },
+      "accuracy": 0.9091145833333333,
+      "macro avg": {
+        "precision": 0.8964648835817605,
+        "recall": 0.9056096846468549,
+        "f1-score": 0.8993149196313609,
+        "support": 3840.0
+      },
+      "weighted avg": {
+        "precision": 0.9161013314527205,
+        "recall": 0.9091145833333333,
+        "f1-score": 0.9112469160125154,
+        "support": 3840.0
+      }
+    }
+  },
+  "feature_count": 48,
+  "train_patients": 2560,
+  "holdout_patients": 640
+}

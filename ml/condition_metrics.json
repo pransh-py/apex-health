@@ -1,0 +1,390 @@
+{
+  "task": "condition",
+  "seed": 42,
+  "best_params": {
+    "C": 1.6
+  },
+  "cv_micro_f1": 0.8374042907644603,
+  "train_metrics": {
+    "micro_f1": 0.8468588171163804,
+    "macro_f1": 0.8416335772294155,
+    "samples_f1": 0.873748034734363,
+    "hamming_loss": 0.022511017628205128,
+    "exact_match": 0.6391276041666667,
+    "report": {
+      "Acute Coronary Syndrome": {
+        "precision": 0.7156363636363636,
+        "recall": 0.9879518072289156,
+        "f1-score": 0.8300295234078447,
+        "support": 996.0
+      },
+      "Acute Kidney Injury": {
+        "precision": 0.5521472392638037,
+        "recall": 0.9615384615384616,
+        "f1-score": 0.7014809041309431,
+        "support": 936.0
+      },
+      "Acute Trauma": {
+        "precision": 0.9716312056737588,
+        "recall": 0.9989583333333333,
+        "f1-score": 0.9851052901900359,
+        "support": 960.0
+      },
+      "Anaphylaxis": {
+        "precision": 0.9246575342465754,
+        "recall": 1.0,
+        "f1-score": 0.9608540925266904,
+        "support": 540.0
+      },
+      "Appendicitis": {
+        "precision": 0.5111420612813371,
+        "recall": 0.9708994708994709,
+        "f1-score": 0.6697080291970803,
+        "support": 756.0
+      },
+      "Arrhythmia": {
+        "precision": 0.8951310861423221,
+        "recall": 0.9922894424673784,
+        "f1-score": 0.9412095639943742,
+        "support": 1686.0
+      },
+      "Asthma Exacerbation": {
+        "precision": 0.7029623698959168,
+        "recall": 0.9887387387387387,
+        "f1-score": 0.8217126813289658,
+        "support": 888.0
+      },
+      "CKD Exacerbation": {
+        "precision": 0.6504672897196262,
+        "recall": 1.0,
+        "f1-score": 0.7882219705549264,
+        "support": 348.0
+      },
+      "Dehydration": {
+        "precision": 0.7561999236932468,
+        "recall": 0.9773175542406312,
+        "f1-score": 0.8526564852656485,
+        "support": 2028.0
+      },
+      "Diabetic Ketoacidosis": {
+        "precision": 0.7296105804555474,
+        "recall": 0.9851190476190477,
+        "f1-score": 0.8383284086112284,
+        "support": 1008.0
+      },
+      "Fracture": {
+        "precision": 0.7603249830737983,
+        "recall": 0.9799301919720768,
+        "f1-score": 0.856271444910408,
+        "support": 1146.0
+      },
+      "Gastroenteritis": {
+        "precision": 0.5127937336814622,
+        "recall": 0.9684418145956607,
+        "f1-score": 0.6705360191191533,
+        "support": 1014.0
+      },
+      "Heart Failure": {
+        "precision": 0.4585597826086957,
+        "recall": 0.9782608695652174,
+        "f1-score": 0.6244218316373727,
+        "support": 690.0
+      },
+      "Hemorrhagic Shock": {
+        "precision": 0.9419191919191919,
+        "recall": 0.9991071428571429,
+        "f1-score": 0.9696707105719238,
+        "support": 1120.0
+      },
+      "Hypertensive Crisis": {
+        "precision": 0.5863422291993721,
+        "recall": 0.9933510638297872,
+        "f1-score": 0.7374136229022705,
+        "support": 752.0
+      },
+      "Hypoglycemia": {
+        "precision": 0.7296105804555474,
+        "recall": 0.9851190476190477,
+        "f1-score": 0.8383284086112284,
+        "support": 1008.0
+      },
+      "Migraine": {
+        "precision": 0.7276785714285714,
+        "recall": 0.9939024390243902,
+        "f1-score": 0.8402061855670103,
+        "support": 492.0
+      },
+      "Musculoskeletal Injury": {
+        "precision": 0.7603249830737983,
+        "recall": 0.9799301919720768,
+        "f1-score": 0.856271444910408,
+        "support": 1146.0
+      },
+      "Pediatric Dehydration": {
+        "precision": 0.7064220183486238,
+        "recall": 1.0,
+        "f1-score": 0.8279569892473119,
+        "support": 231.0
+      },
+      "Pediatric Respiratory Infection": {
+        "precision": 0.98989898989899,
+        "recall": 1.0,
+        "f1-score": 0.9949238578680203,
+        "support": 1176.0
+      },
+      "Pneumonia": {
+        "precision": 0.9411764705882353,
+        "recall": 0.9967637540453075,
+        "f1-score": 0.9681728880157171,
+        "support": 1236.0
+      },
+      "Respiratory Failure": {
+        "precision": 0.4810246679316888,
+        "recall": 0.9941176470588236,
+        "f1-score": 0.6483375959079284,
+        "support": 510.0
+      },
+      "Seizure Disorder": {
+        "precision": 0.7276785714285714,
+        "recall": 0.9939024390243902,
+        "f1-score": 0.8402061855670103,
+        "support": 492.0
+      },
+      "Sepsis": {
+        "precision": 0.8394904458598726,
+        "recall": 0.9784706755753526,
+        "f1-score": 0.9036681522111759,
+        "support": 1347.0
+      },
+      "Stroke": {
+        "precision": 0.974907063197026,
+        "recall": 0.9990476190476191,
+        "f1-score": 0.9868297271872061,
+        "support": 1050.0
+      },
+      "Viral Upper Respiratory Infection": {
+        "precision": 0.8752034725990233,
+        "recall": 0.9920049200492005,
+        "f1-score": 0.9299509945229173,
+        "support": 1626.0
+      },
+      "micro avg": {
+        "precision": 0.741513036215023,
+        "recall": 0.9870939560003177,
+        "f1-score": 0.8468588171163804,
+        "support": 25182.0
+      },
+      "macro avg": {
+        "precision": 0.7470362080500372,
+        "recall": 0.9882754873962335,
+        "f1-score": 0.8416335772294155,
+        "support": 25182.0
+      },
+      "weighted avg": {
+        "precision": 0.7750276967339775,
+        "recall": 0.9870939560003177,
+        "f1-score": 0.8601012122983988,
+        "support": 25182.0
+      },
+      "samples avg": {
+        "precision": 0.8229103417921777,
+        "recall": 0.9870008680555554,
+        "f1-score": 0.873748034734363,
+        "support": 25182.0
+      }
+    }
+  },
+  "holdout_metrics": {
+    "micro_f1": 0.8368553373649521,
+    "macro_f1": 0.8284672331107633,
+    "samples_f1": 0.861966183411496,
+    "hamming_loss": 0.024048477564102565,
+    "exact_match": 0.61640625,
+    "report": {
+      "Acute Coronary Syndrome": {
+        "precision": 0.7566909975669099,
+        "recall": 0.9779874213836478,
+        "f1-score": 0.8532235939643347,
+        "support": 318.0
+      },
+      "Acute Kidney Injury": {
+        "precision": 0.5350467289719626,
+        "recall": 0.9541666666666667,
+        "f1-score": 0.6856287425149701,
+        "support": 240.0
+      },
+      "Acute Trauma": {
+        "precision": 0.964824120603015,
+        "recall": 1.0,
+        "f1-score": 0.9820971867007673,
+        "support": 192.0
+      },
+      "Anaphylaxis": {
+        "precision": 0.8968253968253969,
+        "recall": 0.9912280701754386,
+        "f1-score": 0.9416666666666667,
+        "support": 114.0
+      },
+      "Appendicitis": {
+        "precision": 0.47580645161290325,
+        "recall": 1.0,
+        "f1-score": 0.644808743169399,
+        "support": 177.0
+      },
+      "Arrhythmia": {
+        "precision": 0.9114688128772636,
+        "recall": 0.9805194805194806,
+        "f1-score": 0.9447340980187695,
+        "support": 462.0
+      },
+      "Asthma Exacerbation": {
+        "precision": 0.6590038314176245,
+        "recall": 0.9555555555555556,
+        "f1-score": 0.780045351473923,
+        "support": 180.0
+      },
+      "CKD Exacerbation": {
+        "precision": 0.576,
+        "recall": 1.0,
+        "f1-score": 0.7309644670050761,
+        "support": 72.0
+      },
+      "Dehydration": {
+        "precision": 0.7470039946737683,
+        "recall": 0.9639175257731959,
+        "f1-score": 0.8417104276069017,
+        "support": 582.0
+      },
+      "Diabetic Ketoacidosis": {
+        "precision": 0.7561643835616438,
+        "recall": 0.9787234042553191,
+        "f1-score": 0.8531684698608965,
+        "support": 282.0
+      },
+      "Fracture": {
+        "precision": 0.7552870090634441,
+        "recall": 0.9689922480620154,
+        "f1-score": 0.8488964346349746,
+        "support": 258.0
+      },
+      "Gastroenteritis": {
+        "precision": 0.5048923679060665,
+        "recall": 0.9347826086956522,
+        "f1-score": 0.6556543837357052,
+        "support": 276.0
+      },
+      "Heart Failure": {
+        "precision": 0.3768545994065282,
+        "recall": 0.8819444444444444,
+        "f1-score": 0.5280665280665281,
+        "support": 144.0
+      },
+      "Hemorrhagic Shock": {
+        "precision": 0.9487179487179487,
+        "recall": 0.9955156950672646,
+        "f1-score": 0.9715536105032823,
+        "support": 223.0
+      },
+      "Hypertensive Crisis": {
+        "precision": 0.6219178082191781,
+        "recall": 0.9826839826839827,
+        "f1-score": 0.761744966442953,
+        "support": 231.0
+      },
+      "Hypoglycemia": {
+        "precision": 0.7561643835616438,
+        "recall": 0.9787234042553191,
+        "f1-score": 0.8531684698608965,
+        "support": 282.0
+      },
+      "Migraine": {
+        "precision": 0.7285714285714285,
+        "recall": 1.0,
+        "f1-score": 0.8429752066115702,
+        "support": 102.0
+      },
+      "Musculoskeletal Injury": {
+        "precision": 0.7552870090634441,
+        "recall": 0.9689922480620154,
+        "f1-score": 0.8488964346349746,
+        "support": 258.0
+      },
+      "Pediatric Dehydration": {
+        "precision": 0.5977011494252874,
+        "recall": 1.0,
+        "f1-score": 0.7482014388489209,
+        "support": 52.0
+      },
+      "Pediatric Respiratory Infection": {
+        "precision": 0.9935064935064936,
+        "recall": 1.0,
+        "f1-score": 0.996742671009772,
+        "support": 306.0
+      },
+      "Pneumonia": {
+        "precision": 0.9285714285714286,
+        "recall": 0.9966666666666667,
+        "f1-score": 0.9614147909967846,
+        "support": 300.0
+      },
+      "Respiratory Failure": {
+        "precision": 0.46,
+        "recall": 0.9829059829059829,
+        "f1-score": 0.6267029972752044,
+        "support": 117.0
+      },
+      "Seizure Disorder": {
+        "precision": 0.7285714285714285,
+        "recall": 1.0,
+        "f1-score": 0.8429752066115702,
+        "support": 102.0
+      },
+      "Sepsis": {
+        "precision": 0.8054862842892768,
+        "recall": 0.96996996996997,
+        "f1-score": 0.8801089918256131,
+        "support": 333.0
+      },
+      "Stroke": {
+        "precision": 0.9616858237547893,
+        "recall": 0.996031746031746,
+        "f1-score": 0.9785575048732943,
+        "support": 252.0
+      },
+      "Viral Upper Respiratory Infection": {
+        "precision": 0.884,
+        "recall": 0.9954954954954955,
+        "f1-score": 0.9364406779661016,
+        "support": 444.0
+      },
+      "micro avg": {
+        "precision": 0.7315276787835591,
+        "recall": 0.9776154945229402,
+        "f1-score": 0.8368553373649521,
+        "support": 6299.0
+      },
+      "macro avg": {
+        "precision": 0.7340788415668797,
+        "recall": 0.9790308698719177,
+        "f1-score": 0.8284672331107633,
+        "support": 6299.0
+      },
+      "weighted avg": {
+        "precision": 0.7685218470830285,
+        "recall": 0.9776154945229402,
+        "f1-score": 0.8520744807002383,
+        "support": 6299.0
+      },
+      "samples avg": {
+        "precision": 0.8100659308862432,
+        "recall": 0.9788628472222222,
+        "f1-score": 0.861966183411496,
+        "support": 6299.0
+      }
+    }
+  },
+  "feature_count": 48,
+  "label_count": 26,
+  "train_patients": 2560,
+  "holdout_patients": 640
+}

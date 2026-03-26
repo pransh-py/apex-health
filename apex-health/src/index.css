@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@700&family=Inter:wght@400;500&display=swap');
+
+@theme {
+  --font-fustat: "Fustat", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-slate-900 font-inter;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .glass-navbar {
+    @apply backdrop-blur-[50px] bg-white/30 rounded-[16px] border border-black/10 shadow-[inset_0px_4px_4px_0px_rgba(255,255,255,0.25)];
+  }
+  
+  .glass-cta {
+    @apply bg-[#0084FF]/80 backdrop-blur-[2px] rounded-[16px] text-white shadow-[inset_0px_4px_4px_0px_rgba(255,255,255,0.35)] transition-transform duration-200 hover:scale-[1.02];
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-slate-900 to-slate-500;
+  }
+}

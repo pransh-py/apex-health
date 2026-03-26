@@ -1,0 +1,341 @@
+/* ======================================
+   NurseDashboard.css — Liquid Glass Theme
+   Shared classes used by all dashboard pages
+   ====================================== */
+
+/* ====== Page ====== */
+.nurse-page {
+  min-height: 100vh;
+  color: var(--slate-900);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.nurse-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--content-bg);
+  color: var(--slate-400);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* ====== Header (kept for backward compat — hidden when Layout used) ====== */
+.nurse-header {
+  display: none;
+}
+
+.nurse-header-left svg { width: 32px; height: 32px; }
+.nurse-header-left span {
+  font-family: 'Fustat', sans-serif;
+  font-size: 16px; font-weight: 700;
+  letter-spacing: -0.01em; color: var(--slate-900);
+}
+
+/* ====== Back / Logout Buttons ====== */
+.logout-btn {
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: rgba(255,255,255,0.5);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--glass-border);
+  color: var(--slate-600);
+  font-family: 'Inter', sans-serif;
+}
+.logout-btn:hover {
+  background: var(--danger-bg);
+  color: var(--danger);
+  border-color: var(--danger-border);
+}
+
+.back-btn {
+  padding: 9px 20px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: var(--card-bg);
+  border: 1px solid var(--glass-border);
+  color: var(--slate-500);
+  margin-bottom: 16px;
+  font-family: 'Inter', sans-serif;
+}
+.back-btn:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: var(--brand-10);
+}
+
+/* ====== Main Content ====== */
+.nurse-main {
+  padding: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ====== Action Buttons ====== */
+.nurse-actions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.action-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 24px;
+  border: none;
+  border-radius: var(--card-radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: var(--glass-inner);
+}
+.action-btn svg { width: 20px; height: 20px; }
+
+.action-btn-emergency {
+  background: var(--danger);
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.2), var(--glass-inner);
+}
+.action-btn-emergency:hover {
+  background: #dc2626;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.3);
+}
+
+.action-btn-inpatient {
+  background: var(--brand);
+  box-shadow: 0 4px 14px rgba(0, 132, 255, 0.2), var(--glass-inner);
+}
+.action-btn-inpatient:hover {
+  background: var(--brand-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(0, 132, 255, 0.3);
+}
+
+/* ====== Section Title ====== */
+.section-title {
+  font-family: 'Fustat', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--slate-900);
+  margin: 0 0 20px 0;
+  letter-spacing: -0.02em;
+}
+
+/* ====== Card Grid ====== */
+.triage-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* ====== Triage Card — Glassmorphism ====== */
+.triage-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+  transition: all 0.2s;
+}
+.triage-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+.triage-card.clickable { cursor: pointer; }
+.triage-card.emergency-card {
+  border-left: 3px solid var(--danger);
+}
+
+.triage-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.patient-name {
+  font-family: 'Fustat', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--slate-900);
+  letter-spacing: -0.01em;
+}
+
+.patient-meta {
+  font-size: 12px;
+  color: var(--slate-400);
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+/* ====== Risk Badges ====== */
+.risk-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  font-family: 'Inter', sans-serif;
+}
+
+.risk-high {
+  background: var(--danger-bg);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+}
+.risk-moderate {
+  background: var(--warning-bg);
+  color: var(--warning);
+  border: 1px solid var(--warning-border);
+}
+.risk-low {
+  background: var(--success-bg);
+  color: var(--success);
+  border: 1px solid var(--success-border);
+}
+.risk-critical {
+  background: var(--danger);
+  color: #fff;
+}
+.risk-unknown {
+  background: var(--slate-100);
+  color: var(--slate-400);
+  border: 1px solid var(--slate-200);
+}
+
+/* ====== Vitals Grid ====== */
+.vitals-grid {
+  display: flex;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  margin-bottom: 14px;
+  background: var(--slate-50);
+}
+
+.vital-item {
+  flex: 1;
+  padding: 10px 8px;
+  text-align: center;
+  background: transparent;
+  border-right: 1px solid var(--glass-border);
+  transition: background 0.15s;
+}
+.vital-item:last-child { border-right: none; }
+
+.vital-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--slate-400);
+  margin-bottom: 4px;
+  letter-spacing: 0.05em;
+}
+
+.vital-value {
+  font-family: 'Fustat', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--slate-900);
+}
+
+/* ====== Card Footer ====== */
+.triage-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+.department {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--brand);
+  text-transform: capitalize;
+}
+
+.timestamp {
+  font-size: 11px;
+  color: var(--slate-400);
+}
+
+/* ====== Empty State ====== */
+.no-data {
+  text-align: center;
+  color: var(--slate-400);
+  font-size: 14px;
+  padding: 48px 0;
+  font-weight: 500;
+}
+
+/* ====== Symptom Tags ====== */
+.symptom-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.symptom-tag {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.symptom-tag.critical {
+  background: var(--danger-bg);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+}
+.symptom-tag.moderate {
+  background: var(--warning-bg);
+  color: #d97706;
+  border: 1px solid var(--warning-border);
+}
+.symptom-tag.mild {
+  background: var(--success-bg);
+  color: #059669;
+  border: 1px solid var(--success-border);
+}
+
+/* ====== Error Banner ====== */
+.error-banner {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  background: var(--danger-bg);
+  border: 1px solid var(--danger-border);
+  border-radius: 12px;
+  color: var(--danger);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 1024px) {
+  .triage-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .nurse-main { padding: 20px 16px; }
+  .nurse-actions { flex-direction: column; }
+  .triage-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .nurse-name { font-size: 12px; }
+}

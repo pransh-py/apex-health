@@ -1,0 +1,11 @@
+Age,Gender,Heart_Rate,Oxygen,Temperature,Systolic_BP,Chest_Pain,Severe_Breathlessness,Sudden_Confusion,Stroke_Symptoms,Seizure,Severe_Trauma,Uncontrolled_Bleeding,Loss_of_Consciousness,Severe_Allergic_Reaction,Persistent_Fever,Vomiting,Moderate_Abdominal_Pain,Persistent_Cough,Moderate_Breathlessness,Severe_Headache,Dizziness,Dehydration,Palpitations,Migraine,Mild_Headache,Sore_Throat,Runny_Nose,Mild_Cough,Fatigue,Body_Ache,Mild_Abdominal_Pain,Skin_Rash,Mild_Back_Pain,Mild_Joint_Pain,Diabetes,Hypertension,Heart_Disease,Asthma,Chronic_Kidney_Disease,Previous_Stroke,Smoker,Obese,Previous_Heart_Attack,Previous_Hospitalization
+72,Male,142,85,39.2,185,1,1,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,1,1,1,1
+28,Female,78,98,36.8,118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+55,Male,110,91,38.5,160,0,0,0,0,0,0,0,0,0,1,1,1,0,0,1,1,1,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0,0,1,0,0,1,0,1
+45,Female,95,94,37.8,145,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0
+8,Male,130,96,39.5,100,0,0,0,0,1,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+65,Female,58,93,36.5,170,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1
+34,Male,88,97,37.0,125,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0
+80,Female,50,88,36.2,195,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,1,1,1,0,1,0,0,1,1,1
+42,Male,105,95,38.0,140,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,1,0,0,0
+19,Female,72,99,36.9,110,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,79 @@
+ML Folder Summary
+=================
+
+This folder now contains a reproducible synthetic-data pipeline for three tasks:
+
+1. Risk classification
+2. Department routing
+3. Multi-label condition suggestion
+
+Key fixes applied
+-----------------
+
+- Reproducible generation and training with a fixed seed (`SEED = 42`)
+- Patient-grouped train/holdout evaluation to stop leakage across timesteps
+- Regularized models instead of unconstrained forests fit on the full dataset
+- Metrics are saved to JSON files for train and holdout splits
+- Non-interactive dataset validators and task auditors
+- Condition training no longer uses `Risk` or `Department` as direct features
+- Empty placeholder files and stale pipeline scripts were replaced with working versions
+
+Pipeline order
+--------------
+
+1. `data_gen_best.py`
+   Generates `master_dataset_v2.csv`
+
+2. `risk_data_gen.py`
+   Adds `Risk`, `Risk_Score`, `Risk_Confidence`, `Top_Factors`
+
+3. `dep_gen.py`
+   Adds `Department`, `Department_Confidence`
+
+4. `cond_gen.py`
+   Adds `Predicted_Conditions`
+
+5. `train_risk.py`
+   Saves:
+   - `risk_model.pkl`
+   - `risk_features.pkl`
+   - `risk_metrics.json`
+
+6. `train_department.py`
+   Saves:
+   - `department_model.pkl`
+   - `department_features.pkl`
+   - `department_metrics.json`
+
+7. `train_condition.py`
+   Saves:
+   - `condition_model.pkl`
+   - `condition_features.pkl`
+   - `condition_labels.pkl`
+   - `condition_metrics.json`
+
+8. `test_risk.py`, `test_department.py`, `test_condition.py`
+   Recompute holdout metrics using the grouped split
+
+9. `risk_tester.py`, `dep_tester.py`, `cond_testing.py`
+   Sanity checks for performance gaps and dataset health
+
+10. `data_set_tester_1.py`, `data_set_tester_2.py`
+    Schema and range validation for master and derived datasets
+
+Important design decisions
+--------------------------
+
+- Every patient has 6 timesteps.
+- Splits are grouped by `Patient_ID`, so a patient never appears in both train and holdout.
+- Risk and department use regularized random forests.
+- Condition uses one-vs-rest logistic regression for a lower-overfit multi-label baseline.
+- Missing vitals are preserved with missingness flags and imputed at feature-build time.
+
+Main files
+----------
+
+- `pipeline_utils.py`: shared constants, grouped splitting, feature building, metrics helpers
+- `run_pipeline.py`: full end-to-end runner
+- `data_gen_new.py`: larger-dataset generator entrypoint
+- `ecg_function.py`: standalone ECG feature extraction utility

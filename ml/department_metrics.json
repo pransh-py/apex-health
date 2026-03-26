@@ -1,0 +1,174 @@
+{
+  "task": "department",
+  "seed": 42,
+  "best_params": {
+    "n_estimators": 320,
+    "max_depth": 16,
+    "min_samples_leaf": 6,
+    "min_samples_split": 12
+  },
+  "cv_macro_f1": 0.9725901453460066,
+  "train_metrics": {
+    "accuracy": 0.9838541666666667,
+    "macro_f1": 0.9831064249954944,
+    "weighted_f1": 0.9838715326155913,
+    "report": {
+      "Cardiology": {
+        "precision": 0.9875222816399287,
+        "recall": 0.9857651245551602,
+        "f1-score": 0.9866429207479964,
+        "support": 1686.0
+      },
+      "Emergency": {
+        "precision": 0.9986675549633578,
+        "recall": 0.9993333333333333,
+        "f1-score": 0.9990003332222592,
+        "support": 1500.0
+      },
+      "Endocrinology": {
+        "precision": 0.9794921875,
+        "recall": 0.9950396825396826,
+        "f1-score": 0.9872047244094488,
+        "support": 1008.0
+      },
+      "Gastroenterology": {
+        "precision": 0.9787234042553191,
+        "recall": 0.9762796504369539,
+        "f1-score": 0.9775,
+        "support": 1602.0
+      },
+      "General_Medicine": {
+        "precision": 0.9713648196355522,
+        "recall": 0.9893939393939394,
+        "f1-score": 0.9802964908988553,
+        "support": 2640.0
+      },
+      "Nephrology": {
+        "precision": 0.9411764705882353,
+        "recall": 0.9743589743589743,
+        "f1-score": 0.9574803149606299,
+        "support": 936.0
+      },
+      "Neurology": {
+        "precision": 0.9880159786950732,
+        "recall": 0.9623865110246433,
+        "f1-score": 0.9750328515111695,
+        "support": 1542.0
+      },
+      "Orthopedics": {
+        "precision": 0.9910233393177738,
+        "recall": 0.9633507853403142,
+        "f1-score": 0.9769911504424779,
+        "support": 1146.0
+      },
+      "Pediatrics": {
+        "precision": 0.9974554707379135,
+        "recall": 1.0,
+        "f1-score": 0.9987261146496815,
+        "support": 1176.0
+      },
+      "Pulmonology": {
+        "precision": 0.9976201808662541,
+        "recall": 0.9868173258003766,
+        "f1-score": 0.9921893491124261,
+        "support": 2124.0
+      },
+      "accuracy": 0.9838541666666667,
+      "macro avg": {
+        "precision": 0.9831061688199408,
+        "recall": 0.9832725326783379,
+        "f1-score": 0.9831064249954944,
+        "support": 15360.0
+      },
+      "weighted avg": {
+        "precision": 0.9840323894511137,
+        "recall": 0.9838541666666667,
+        "f1-score": 0.9838715326155913,
+        "support": 15360.0
+      }
+    }
+  },
+  "holdout_metrics": {
+    "accuracy": 0.9765625,
+    "macro_f1": 0.9754750559070349,
+    "weighted_f1": 0.9765607797960499,
+    "report": {
+      "Cardiology": {
+        "precision": 0.978021978021978,
+        "recall": 0.9632034632034632,
+        "f1-score": 0.9705561613958561,
+        "support": 462.0
+      },
+      "Emergency": {
+        "precision": 0.996742671009772,
+        "recall": 1.0,
+        "f1-score": 0.99836867862969,
+        "support": 306.0
+      },
+      "Endocrinology": {
+        "precision": 0.9652777777777778,
+        "recall": 0.9858156028368794,
+        "f1-score": 0.9754385964912281,
+        "support": 282.0
+      },
+      "Gastroenterology": {
+        "precision": 0.9752475247524752,
+        "recall": 0.9800995024875622,
+        "f1-score": 0.9776674937965261,
+        "support": 402.0
+      },
+      "General_Medicine": {
+        "precision": 0.9696969696969697,
+        "recall": 0.9813333333333333,
+        "f1-score": 0.975480450629556,
+        "support": 750.0
+      },
+      "Nephrology": {
+        "precision": 0.925,
+        "recall": 0.925,
+        "f1-score": 0.925,
+        "support": 240.0
+      },
+      "Neurology": {
+        "precision": 0.9686609686609686,
+        "recall": 0.96045197740113,
+        "f1-score": 0.9645390070921985,
+        "support": 354.0
+      },
+      "Orthopedics": {
+        "precision": 0.9844357976653697,
+        "recall": 0.9806201550387597,
+        "f1-score": 0.9825242718446602,
+        "support": 258.0
+      },
+      "Pediatrics": {
+        "precision": 0.9935064935064936,
+        "recall": 1.0,
+        "f1-score": 0.996742671009772,
+        "support": 306.0
+      },
+      "Pulmonology": {
+        "precision": 0.9978768577494692,
+        "recall": 0.9791666666666666,
+        "f1-score": 0.9884332281808622,
+        "support": 480.0
+      },
+      "accuracy": 0.9765625,
+      "macro avg": {
+        "precision": 0.9754467038841275,
+        "recall": 0.9755690700967794,
+        "f1-score": 0.9754750559070349,
+        "support": 3840.0
+      },
+      "weighted avg": {
+        "precision": 0.9766313213979375,
+        "recall": 0.9765625,
+        "f1-score": 0.9765607797960499,
+        "support": 3840.0
+      }
+    }
+  },
+  "feature_count": 48,
+  "train_patients": 2560,
+  "holdout_patients": 640
+}
